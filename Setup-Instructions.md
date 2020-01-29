@@ -2,17 +2,23 @@
 
 ## setup
 
+- Download and install [Node.js](https://nodejs.org/en/download/)
+  - [Installing via package manager](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions-enterprise-linux-fedora-and-snap-packages)
 - Clone this repo 
 - From `/code` run: `npm install`
 - From `/code/client` run: `npm install`
-- setup MongoDB so that it is running on localhost
-  - Frontend team don't worry about this
+
+*For Backend Team*
+- Install and setup [MongoDB Community Edition](https://docs.mongodb.com/guides/server/install/)
+  - MongoDB should be running on localhost
 
 ## Running
 
 To launch the website you will need to run the servers for Express and React. These will need to be running concurrently.
 
-(Express) In one terminal:
+
+(Express) In one terminal:<br>
+*For Backend Team* 
 - From `/code` run: `node app.js`
 - This will start an node.js express server on port 5000
 
