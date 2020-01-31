@@ -10,6 +10,8 @@ The white logo won't show up on here since the background is transparent, but we
 ### Logo Usage
 ***
 
+The logo will be used on all navigation bars at the top of each page. The white logo will be used for the home page navigation bar, and the dark logo will be used for all other navigation bars. The white logo is also used in the footer that appears on each page of the website.  
+
 ### Color Scheme
 ***
 
