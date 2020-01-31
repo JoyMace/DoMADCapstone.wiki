@@ -27,3 +27,5 @@ The logo will be used on all navigation bars at the top of each page. The white 
  
 ### Typography
 ***
+
+We will be using the font Roboto Slab for all uses on the website unless another font is agreed upon.
