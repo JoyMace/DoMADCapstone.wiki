@@ -5,7 +5,7 @@
 ***
 
 ![](https://github.com/JoyMace/DoMADCapstone/blob/master/images/DoMADLogoDark.svg)  
-![](https://github.com/JoyMace/DoMADCapstone/blob/master/images/WhiteDOMADlogo.svg)  
+The white logo won't show up on here since the background is transparent, but we have the logo above in white.
 
 ### Logo Usage
 ***
