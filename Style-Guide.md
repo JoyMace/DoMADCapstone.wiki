@@ -15,7 +15,7 @@ The logo will be used on all navigation bars at the top of each page. The white 
 ### Color Scheme
 ***
 
-#010925 ![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAVAAAACWCAMAAAC/8CD2AAAABlBMVEUBCSUACSVuATgZAAAAuklEQVR4nO3WsQkDQRAEwVf+SSsBGQOyer/KOTjYtud5gJf5/H6377+ObzYBANhU9l2lCQCcVZkjlSYAAJvKvqs0AYCzKnOk0gQAYFPZd5UmAHBWZY5UmgAAbCr7rtIEAM6qzJFKEwCATWXfVZoAwFmVOVJpAgCwqey7ShMAOKsyRypNAAA2lX1XaQIAZ1XmSKUJAMCmsu8qTQDgrMocqTQBANhU9l2lCQCcVZkjlSYAAJvKvqs0gff4AjwKA3Ezpn8nAAAAAElFTkSuQmCC)
+#010925 -- Used for some buttons, blog posts, country name block, drop downs on home page, 
 
 ### Typography
 ***
