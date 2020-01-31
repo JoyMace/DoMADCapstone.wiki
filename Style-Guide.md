@@ -15,5 +15,7 @@ The logo will be used on all navigation bars at the top of each page. The white 
 ### Color Scheme
 ***
 
+#010925
+
 ### Typography
 ***
