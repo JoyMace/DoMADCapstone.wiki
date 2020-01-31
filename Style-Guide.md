@@ -16,6 +16,7 @@ The logo will be used on all navigation bars at the top of each page. The white 
 ***
 
 #010925 -- Used for some buttons, blog posts, country name block, drop downs on home page, 
-
+#068ABA -- Used for the "Create your DoMAD account" button in the register page,
+ 
 ### Typography
 ***
