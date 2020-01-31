@@ -15,7 +15,7 @@ The logo will be used on all navigation bars at the top of each page. The white 
 ### Color Scheme
 ***
 
-#010925 -- Used for some buttons, blog posts, country name block, drop downs on home page, 
+#010925 -- Used for some buttons, blog posts, country name block, drop downs on home page, some font (headers & font on a white background)
 #068ABA -- Used for the "Create your DoMAD account" button in the register page,
  
 ### Typography
