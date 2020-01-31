@@ -20,6 +20,8 @@ The logo will be used on all navigation bars at the top of each page. The white 
 #7B7E8D -- Used for some buttons in the country page,
    
 #068ABA -- Used for the "Create your DoMAD account" button in the register page,
+
+#414048 -- Used for footer, the "Contact us" and "Create account" blocks,
  
 ### Typography
 ***
