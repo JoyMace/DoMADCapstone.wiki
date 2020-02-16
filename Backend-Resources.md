@@ -17,6 +17,7 @@ The input for each API will give the HTML input name and type.
  - on failure, it redirects to `/failure`
 <br><br>
 
+
 **signup**: POST - `/api/user/signup` <br>
 <u>input</u>
  - username: text
@@ -37,12 +38,16 @@ The input for each API will give the HTML input name and type.
  - if all above pass, creates new user un database
 <br><br>
 
+
 **logout**: POST - `/api/user/logout` <br>
 <u>input</u>
  - none
 
 <u>result</u>
  - logs user out of local session
+
+**notes**
+- [Email confirmation/Reset info](https://github.com/JoyMace/DoMADCapstone/wiki/Login-Email-Support)
 
 ## Testing
 
