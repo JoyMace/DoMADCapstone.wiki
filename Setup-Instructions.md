@@ -12,6 +12,30 @@
 - Install and setup [MongoDB Community Edition](https://docs.mongodb.com/guides/server/install/)
   - MongoDB should be running on localhost
 
+*For Frontend Team*
+- It is important that you comment out the following code in order to not have issues with react trying to communicate with the backend:
+  - Error caused without commenting: `Proxy error: Could not proxy request /express_backend from localhost:3000 to http://localhost:5000/`
+  - In `code/client/src/App.js`: Comment out:
+
+```
+componentDidMount() {
+      // Call our fetch function below once the component mounts
+    this.callBackendAPI()
+      .then(res => this.setState({ data: res.express })) 
+      .catch(err => console.log(err));
+  }
+    // Fetches our GET route from the Express server. (Note the route we are fetching matches the GET route from server.js
+  callBackendAPI = async () => {
+    const response = await fetch('/express_backend');
+    const body = await response.json();
+
+    if (response.status !== 200) {
+      throw Error(body.message) 
+    }   
+    return body;
+  }; 
+```
+
 ## Running
 
 To launch the website you will need to run the servers for Express and React. These will need to be running concurrently.
