@@ -3,7 +3,7 @@ Here is all the information required to understand and interact with the backend
 
 ## API
 To use an internal API you will make REST requests to `/api/[category]/[request]`.
-The input for each API will give the HTML input name and type.
+The input for each API will give the HTML input name and type. For specific information about return status code and message see: `/code/config/resCode.js`
 
 ### <u>User</u>
 
@@ -13,8 +13,7 @@ The input for each API will give the HTML input name and type.
  - password: text (password)
 
 <u>result</u>
- - on success, it redirects to `/success` and creates local session for user
- - on failure, it redirects to `/failure`
+ - If successful it logs a user in and creates a passport session for them to keep them logged in
 <br><br>
 
 
