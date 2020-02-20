@@ -7,7 +7,7 @@ The input for each API will give the HTML input name and type. For specific info
 
 ### <u>User</u>
 
-**login**: POST - `/api/user/login` <br>
+**login**: POST - `/api/user/auth/login` <br>
 <u>input</u>
  - username: text
  - password: text (password)
@@ -17,7 +17,7 @@ The input for each API will give the HTML input name and type. For specific info
 <br><br>
 
 
-**signup**: POST - `/api/user/signup` <br>
+**signup**: POST - `/api/user/auth/signup` <br>
 <u>input</u>
  - username: text
  - firstName: text
@@ -38,7 +38,7 @@ The input for each API will give the HTML input name and type. For specific info
 <br><br>
 
 
-**logout**: POST - `/api/user/logout` <br>
+**logout**: POST - `/api/user/auth/logout` <br>
 <u>input</u>
  - none
 
