@@ -9,8 +9,8 @@ The input for each API will give the HTML input name and type. For specific info
 
 **login**: POST - `/api/user/auth/login` <br>
 <u>input</u>
- - username: text
- - password: text (password)
+ - username: String
+ - password: String
 
 <u>result</u>
  - If successful it logs a user in and creates a passport session for them to keep them logged in
@@ -19,12 +19,12 @@ The input for each API will give the HTML input name and type. For specific info
 
 **signup**: POST - `/api/user/auth/signup` <br>
 <u>input</u>
- - username: text
- - firstName: text
- - lastName: text
- - email: text
- - password: text (password)
- - verifyPassword: text (password)
+ - username: String
+ - firstName: String
+ - lastName: String
+ - email: String
+ - password: String
+ - verifyPassword: String
 
 <u>result</u>
  - checks for:
@@ -44,6 +44,56 @@ The input for each API will give the HTML input name and type. For specific info
 
 <u>result</u>
  - logs user out of local session
+
+### <u>Trip</u>
+
+**report trip**: POST - `/api/user/trip/report` <br>
+<u>input</u>
+ - userID: String
+ - tripDate: Date
+ - tripLoc: String
+ - donations: String[]
+ - ratings: Number[]
+ - notes: String
+ - isPrivate: boolean
+
+<u>result</u>
+ - checks if location exists, if not creates new location
+ - creates donations for each new donation
+ - saves new trip
+ - locates user and saves this their list of tripIDs
+<br><br>
+
+**toggle privacy**: POST - `/api/user/trip/toggle-privacy` <br>
+<u>input</u>
+ - tripID: String
+
+<u>result</u>
+ - finds given trip and toggles the privacy setting
+<br><br>
+
+**delete trip**: POST - `/api/user/trip/delete` <br>
+<u>input</u>
+ - tripID: String
+
+<u>result</u>
+ - deletes the given trip from database
+<br><br>
+
+**user trips**: POST - `/api/user/trip/user-trips` <br>
+<u>input</u>
+ - userID: String
+
+<u>result</u>
+ - returns the trips of a given user
+<br><br>
+
+**all trips**: POST - `/api/user/trip/all-trips` <br>
+<u>input</u>
+
+<u>result</u>
+ - returns all trips in database
+<br><br>
 
 **notes**
 - [Email confirmation/Reset info](https://github.com/JoyMace/DoMADCapstone/wiki/Login-Email-Support)
