@@ -58,10 +58,10 @@ The input for each API will give the HTML input name and type. For specific info
  - isPrivate: boolean
 
 <u>result</u>
- - checks if location exists, if not creates new location
- - creates donations for each new donation
+ - checks if location exists, if not creates new location (TODO)
+ - creates entries for each new donation (TODO)
  - saves new trip
- - locates user and saves this their list of tripIDs
+
 <br><br>
 
 **toggle privacy**: POST - `/api/user/trip/toggle-privacy` <br>
@@ -80,19 +80,27 @@ The input for each API will give the HTML input name and type. For specific info
  - deletes the given trip from database
 <br><br>
 
-**user trips**: POST - `/api/user/trip/user-trips` <br>
+**user trips**: GET - `/api/user/trip/user-trips` <br>
 <u>input</u>
- - userID: String
+ - userID: String ( optional if user is logged in with passport session )
+ - onlyPublic: boolean ( optional )
+ - limit: Int ( optional default=50 )
+ - offset: Int ( optional default=0 )
 
 <u>result</u>
  - returns the trips of a given user
+    - If specified will return only public trips
 <br><br>
 
-**all trips**: POST - `/api/user/trip/all-trips` <br>
+**all trips**: GET - `/api/user/trip/all-trips` <br>
 <u>input</u>
+ - onlyPublic: boolean ( optional )
+ - limit: Int ( optional default=50 )
+ - offset: Int ( optional default=0 )
 
 <u>result</u>
  - returns all trips in database
+    - If specified will return only public trips
 <br><br>
 
 **notes**
