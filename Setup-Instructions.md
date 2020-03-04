@@ -52,6 +52,10 @@ To launch the website you will need to run the servers for Express and React. Th
 - After this starts, React will open the website in a new browser tab
   - If not go to localhost:3000
 
+## Common Problems
+
+- When running `npm install` if you get any errors, try deleting `package-lock.json`
+
 ## Other
 
 More information about file structure see [README](https://github.com/JoyMace/DoMADCapstone/blob/master/README.md) <br>
