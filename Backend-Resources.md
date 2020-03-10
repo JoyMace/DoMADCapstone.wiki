@@ -51,9 +51,10 @@ The input for each API will give the HTML input name and type. For specific info
 <u>input</u>
  - userID: String
  - tripDate: Date
- - tripLoc: String
- - donations: String[]
- - ratings: Number[]
+ - country: String
+ - city: String
+ - donations: String[] // These will probably be changed to fix the front end
+ - ratings: Number[] // ^^^^^^
  - notes: String
  - isPrivate: boolean
 
