@@ -1,10 +1,68 @@
 # Backend Resources
-Here is all the information required to understand and interact with the backend components.
+Here is all the information required to understand and interact with the backend.
 
 ## API
-To use an internal API you will make REST requests to `/api/[category]/[request]`.
-The input for each API will give the HTML input name and type. For specific information about return status code and message see: `/code/config/resCode.js`
 
+### How To Use
+
+The following examples are for making GET and POST requests in react. Note that for the example of calling react REST function this is for calling it when a component mounts, but this is just one example of calling the custom REST functions.
+
+**Calling react REST function**
+```
+  componentDidMount() {
+    // Call our fetch function below once the component mounts
+    this.getExample()
+      .then(res => console.log(res))
+      .catch(err => console.log(err));
+
+    this.postExample()
+      .then(res => console.log(res))
+      .catch(err => console.log(err));
+  }
+```
+**GET**
+```
+  getExample = async () => {
+
+    const response = await fetch('/api/user/trip/all-trips');
+    const data = await response.json();
+    if (response.status !== 200) {
+      throw Error(response.message)
+    }
+    
+    return data;
+  };
+```
+**POST**
+```
+  postExample = async () => {
+
+    const reqBody = {
+      "username": "JohnnyD",
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "JohnnyD@me.com",
+      "password": "Password",
+      "verifyPassword": "Password",
+      "country": "brazil",
+      "city": "Rio De Janeiro"
+    }
+    
+    const requestOptions = {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(reqBody)
+    };
+
+    const response = await fetch('/api/user/auth/signup', requestOptions);
+    const data = await response.json();
+    if (response.status !== 200) {
+      throw Error(data.message)
+    }
+
+    return data;
+  };
+```
 ### Authentication
 ***
 
