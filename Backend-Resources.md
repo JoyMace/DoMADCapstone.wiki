@@ -5,7 +5,8 @@ Here is all the information required to understand and interact with the backend
 To use an internal API you will make REST requests to `/api/[category]/[request]`.
 The input for each API will give the HTML input name and type. For specific information about return status code and message see: `/code/config/resCode.js`
 
-### <u>User</u>
+### User
+***
 
 **login**: POST - `/api/user/auth/login` <br>
 <u>input</u>
@@ -45,7 +46,8 @@ The input for each API will give the HTML input name and type. For specific info
 <u>result</u>
  - logs user out of local session
 
-### <u>Trip</u>
+### Trip
+***
 
 **report trip**: POST - `/api/user/trip/report` <br>
 <u>input</u>
