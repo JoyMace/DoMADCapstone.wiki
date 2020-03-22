@@ -5,7 +5,7 @@ Here is all the information required to understand and interact with the backend
 To use an internal API you will make REST requests to `/api/[category]/[request]`.
 The input for each API will give the HTML input name and type. For specific information about return status code and message see: `/code/config/resCode.js`
 
-### User
+### Authentication
 ***
 
 **login**: POST - `/api/user/auth/login` <br>
@@ -17,6 +17,12 @@ The input for each API will give the HTML input name and type. For specific info
  - If successful it logs a user in and creates a passport session for them to keep them logged in
 <br><br>
 
+**logout**: POST - `/api/user/auth/logout` <br>
+<u>input</u>
+ - none
+
+<u>result</u>
+ - logs user out of local session
 
 **signup**: POST - `/api/user/auth/signup` <br>
 <u>input</u>
@@ -38,16 +44,46 @@ The input for each API will give the HTML input name and type. For specific info
  - if all above pass, creates new user un database
 <br><br>
 
+### Profile
+***
 
-**logout**: POST - `/api/user/auth/logout` <br>
-<u>input</u>
- - none
+<strong>profile</strong>: GET - <code>/api/user/profile</code>
 
-<u>result</u>
- - logs user out of local session
+<ins>input</ins>
+
+- req.body: UserID
+ 
+<ins>result</ins>
+
+- on success, User profile data is retrieved from the database that consists of:
+    - firstName: user.firstName 
+    - lastName: user.lastName
+    - signupDate: user.signupDate 
+    - locationID: user.locationID
+    - tripsCount: tripsCount
+    - donationsCount: donationsCount
+
+- on failure, 'Could not find user profile'
 
 ### Trip
 ***
+
+**all trips**: GET - `/api/user/trip/all-trips` <br>
+<u>input</u>
+ - onlyPublic: boolean ( optional )
+ - limit: Int ( optional default=50 )
+ - offset: Int ( optional default=0 )
+
+<u>result</u>
+ - returns all trips in database
+    - If specified will return only public trips
+
+**delete trip**: POST - `/api/user/trip/delete` <br>
+<u>input</u>
+ - tripID: String
+
+<u>result</u>
+ - deletes the given trip from database
 
 **report trip**: POST - `/api/user/trip/report` <br>
 <u>input</u>
@@ -65,22 +101,12 @@ The input for each API will give the HTML input name and type. For specific info
  - creates entries for each new donation (TODO)
  - saves new trip
 
-<br><br>
-
 **toggle privacy**: POST - `/api/user/trip/toggle-privacy` <br>
 <u>input</u>
  - tripID: String
 
 <u>result</u>
  - finds given trip and toggles the privacy setting
-<br><br>
-
-**delete trip**: POST - `/api/user/trip/delete` <br>
-<u>input</u>
- - tripID: String
-
-<u>result</u>
- - deletes the given trip from database
 <br><br>
 
 **user trips**: GET - `/api/user/trip/user-trips` <br>
@@ -92,17 +118,6 @@ The input for each API will give the HTML input name and type. For specific info
 
 <u>result</u>
  - returns the trips of a given user
-    - If specified will return only public trips
-<br><br>
-
-**all trips**: GET - `/api/user/trip/all-trips` <br>
-<u>input</u>
- - onlyPublic: boolean ( optional )
- - limit: Int ( optional default=50 )
- - offset: Int ( optional default=0 )
-
-<u>result</u>
- - returns all trips in database
     - If specified will return only public trips
 <br><br>
 
