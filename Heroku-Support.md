@@ -21,8 +21,7 @@ Deploying can take a few minutes since it needs to create a production build of 
 
 ### Monitoring Heroku
 
-Make sure you have connected to DoMAD in the Heroku CLI
- - `heroku login`
+Make sure you have connected to DoMAD in the Heroku CLI: `heroku login`
 
 Viewing heroku logs: `heroku logs` <br>
 Viewing heroku logs live: `heroku logs --tails`
