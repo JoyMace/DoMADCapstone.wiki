@@ -179,6 +179,46 @@ The following examples are for making GET and POST requests in react. Note that 
     - If specified will return only public trips
 <br><br>
 
+### Country
+***
+
+<strong>country</strong>: POST - <code>/api/user/insert-country-info</code>
+
+<ins>input</ins>
+
+- name: String
+- abbreviation: String
+- generalInformation: Collection
+- statistics: Collection
+ 
+<ins>result</ins>
+
+- on success, country data is inserted into the database that consists of:
+    - name: newCountry.name 
+    - abbreviation: newCountry.abbreviation
+    - generalInformation: newCountry.generalInformation
+    - statistics: newCountry.statistics
+
+- on failure, 'Failed to add country'
+
+
+<strong>country</strong>: GET - <code>/api/user/get-country-info</code>
+
+<ins>input</ins>
+
+- countryName: String
+ 
+<ins>result</ins>
+
+- on success, gets country info from the database that consists of:
+    - name: newCountry.name 
+    - abbreviation: newCountry.abbreviation
+    - generalInformation: newCountry.generalInformation
+    - statistics: newCountry.statistics
+
+- on failure, 'Could not find country'
+
+
 **notes**
 - [Email confirmation/Reset info](https://github.com/JoyMace/DoMADCapstone/wiki/Login-Email-Support)
 - [Unit Tests](https://github.com/JoyMace/DoMADCapstone/wiki/Unit-Test)
