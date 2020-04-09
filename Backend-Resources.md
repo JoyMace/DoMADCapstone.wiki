@@ -182,7 +182,7 @@ The following examples are for making GET and POST requests in react. Note that 
 ### Country
 ***
 
-<strong>country</strong>: POST - <code>/api/user/insert-country-info</code>
+<strong>insert country</strong>: POST - <code>/api/user/insert-country-info</code>
 
 <ins>input</ins>
 
@@ -202,7 +202,7 @@ The following examples are for making GET and POST requests in react. Note that 
 - on failure, 'Failed to add country'
 
 
-<strong>country</strong>: GET - <code>/api/user/get-country-info</code>
+<strong>get country</strong>: GET - <code>/api/user/get-country-info</code>
 
 <ins>input</ins>
 
