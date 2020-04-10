@@ -149,10 +149,19 @@ The following examples are for making GET and POST requests in react. Note that 
  - tripDate: Date
  - country: String
  - city: String
- - donations: String[] // These will probably be changed to fix the front end
- - ratings: Number[] // ^^^^^^
+ - donations: DONATIONJSON[] // see bellow
  - notes: String
  - isPrivate: boolean
+```
+DONATIONJSON = {
+  "itemName": "TEST",
+  "category": "Health",
+  "rating": 5,
+  "suggestion": false,
+  "organization": false
+}
+```
+This can contain any information that a donation might have. see [donation model](https://github.com/JoyMace/DoMADCapstone/blob/master/code/models/donation.js)
 
 <u>result</u>
  - checks if location exists, if not creates new location (TODO)
