@@ -235,9 +235,8 @@ This can contain any information that a donation might have. see [donation model
  
 <ins>result</ins>
 
-- on success, gets list of organizations pertaining to input countryName (may be empty), an organization consists of:
-    - orgName: foundCountry.organizations[i].orgName
-    - link: foundCountry.organizations[i].link
+- on success, gets list of organizationIDs pertaining to input countryName (may be empty):
+    - organizationIDs: foundCountry.organizationIDs
 
 - on failure, 'Could not find country'
 
