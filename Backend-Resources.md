@@ -227,6 +227,19 @@ This can contain any information that a donation might have. see [donation model
 
 - on failure, 'Could not find country'
 
+<strong>get organizations</strong>: GET - <code>/api/user/get-organizations</code>
+
+<ins>input</ins>
+
+- countryName: String
+ 
+<ins>result</ins>
+
+- on success, gets list of organizations pertaining to input countryName (may be empty), an organization consists of:
+    - orgName: foundCountry.organizations[i].orgName
+    - link: foundCountry.organizations[i].link
+
+- on failure, 'Could not find country'
 
 **notes**
 - [Email confirmation/Reset info](https://github.com/JoyMace/DoMADCapstone/wiki/Login-Email-Support)
