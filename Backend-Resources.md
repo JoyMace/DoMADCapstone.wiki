@@ -75,12 +75,24 @@ The following examples are for making GET and POST requests in react. Note that 
  - If successful it logs a user in and creates a passport session for them to keep them logged in
 <br><br>
 
+**check login**: POST - `/api/user/auth/check-login` <br>
+<u>input</u>
+ - none
+
+<u>result</u>
+ - will either return:
+    - user is logged in (200)
+    - there is no user session found (this will mean that the user is not logged in) (500)
+
 **logout**: POST - `/api/user/auth/logout` <br>
 <u>input</u>
  - none
 
 <u>result</u>
  - logs user out of local session
+ - will return with either 
+    - success (200)
+    - no user session found (500)
 
 **signup**: POST - `/api/user/auth/signup` <br>
 <u>input</u>
