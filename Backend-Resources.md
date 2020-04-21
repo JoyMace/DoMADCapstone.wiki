@@ -203,7 +203,7 @@ This can contain any information that a donation might have. see [donation model
 ### Country
 ***
 
-<strong>insert country</strong>: POST - <code>/api/user/country/insert-country-info</code>
+<strong>insert country</strong>: POST - <code>/api/user/country-page/country/insert-country-info</code>
 
 <ins>input</ins>
 
@@ -223,7 +223,7 @@ This can contain any information that a donation might have. see [donation model
 - on failure, 'Failed to add country'
 
 
-<strong>get country</strong>: GET - <code>/api/user/country/get-country-info</code>
+<strong>get country</strong>: GET - <code>/api/user/country-page/country/get-country-info</code>
 
 <ins>input</ins>
 
