@@ -75,7 +75,7 @@ The following examples are for making GET and POST requests in react. Note that 
  - If successful it logs a user in and creates a passport session for them to keep them logged in
 <br><br>
 
-**check login**: POST - `/api/user/auth/check-login` <br>
+**check login**: GET - `/api/user/auth/check-login` <br>
 <u>input</u>
  - none
 
