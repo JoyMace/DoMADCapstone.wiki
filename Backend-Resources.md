@@ -239,7 +239,7 @@ This can contain any information that a donation might have. see [donation model
 
 - on failure, 'Could not find country'
 
-<strong>get organizations</strong>: GET - <code>/api/user/get-organizations</code>
+<strong>get organizations</strong>: GET - <code>/api/country-page/country/get-organizations</code>
 
 <ins>input</ins>
 
@@ -256,7 +256,7 @@ This can contain any information that a donation might have. see [donation model
 
 - on failure, either 'Could not find country' or 'Could not find organizations with given list of IDs'
 
-<strong>insert organizations</strong>: POST- <code>/api/user/insert-organizations</code>
+<strong>insert organizations</strong>: POST- <code>/api/country-page/country/insert-organizations</code>
 
 <ins>input</ins> (Can be array of JSON, but countryName is expected to be the same)
 
@@ -272,7 +272,7 @@ This can contain any information that a donation might have. see [donation model
 
 - On failure, either 'Could not find specified country', 'Could not find organizations', or 'Found country, but failed to update organizationIDs'
 
-<strong>remove organizations</strong>: POST- <code>/api/user/remove-organizations</code>
+<strong>remove organizations</strong>: POST- <code>/api/country-page/country/remove-organizations</code>
 
 <ins>input</ins> (Can be array of JSON, but countryName is expected to be the same)
 
