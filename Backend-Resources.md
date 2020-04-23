@@ -243,14 +243,51 @@ This can contain any information that a donation might have. see [donation model
 
 <ins>input</ins>
 
-- countryName: String
+- name: String
  
+<ins>example call</ins>
+
+- /api/country-page/country/get-organizations?name=Germany
+
 <ins>result</ins>
 
-- on success, gets list of organizationIDs pertaining to input countryName (may be empty):
-    - organizationIDs: foundCountry.organizationIDs
+- on success, gets list of organizations pertaining to the specified country's organizationIDs (country is found with input variable 'name'):
+    - organizations: [organization]
 
-- on failure, 'Could not find country'
+- on failure, either 'Could not find country' or 'Could not find organizations with given list of IDs'
+
+<strong>insert organizations</strong>: POST- <code>/api/user/insert-organizations</code>
+
+<ins>input (Can be array of JSON, but countryName is expected to be the same)</ins>
+
+- orgName: String,
+- countryName: String
+
+<ins>result</ins>
+
+- Checks for:
+  - If body is a list, gets multiple organizations to insert
+
+- On success, inserts organizationIDs to specified country
+
+- On failure, either 'Could not find specified country', 'Could not find organizations', or 'Found country, but failed to update organizationIDs'
+
+<strong>remove organizations</strong>: POST- <code>/api/user/remove-organizations</code>
+
+<ins>input (Can be array of JSON, but countryName is expected to be the same)</ins>
+
+- orgName: String,
+- countryName: String
+
+<ins>result</ins>
+
+- Checks for:
+  - If body is a list, gets multiple organizations to remove
+
+- On success, removes organizations specified from country
+
+- On failure, either 'Could not find specified country', 'Could not find organizations', or 'Found country, but failed to update organizationIDs'
+
 
 **notes**
 - [Email confirmation/Reset info](https://github.com/JoyMace/DoMADCapstone/wiki/Login-Email-Support)
