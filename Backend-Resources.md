@@ -258,7 +258,7 @@ This can contain any information that a donation might have. see [donation model
 
 <strong>insert organizations</strong>: POST- <code>/api/user/insert-organizations</code>
 
-<ins>input (Can be array of JSON, but countryName is expected to be the same)</ins>
+<ins>input</ins> (Can be array of JSON, but countryName is expected to be the same)
 
 - orgName: String,
 - countryName: String
@@ -274,7 +274,7 @@ This can contain any information that a donation might have. see [donation model
 
 <strong>remove organizations</strong>: POST- <code>/api/user/remove-organizations</code>
 
-<ins>input (Can be array of JSON, but countryName is expected to be the same)</ins>
+<ins>input</ins> (Can be array of JSON, but countryName is expected to be the same)
 
 - orgName: String,
 - countryName: String
