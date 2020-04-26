@@ -51,9 +51,16 @@ Output:
 this will create HTML dropdowns for frontend. This will create:
  - Dropdown options with all countries
  - Dropdown options for each continent containing countries in that continent
+ - Search location dropdown data
 
 Files needed:
 - `data/final_country_data.json`
 
 Output:
 - `data/dropdowns/...`
+
+### `save_to_mongo.py` - save data to MongoDB Atlas
+This script will save data to Mongo. Inside the script, there is an option to either save to test or DoMAD database. make sure to set this when you run the script.
+
+Files needed:
+- `data/final_country_data.json`
