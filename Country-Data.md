@@ -5,6 +5,9 @@ Instructions on how to load country data from spreadsheet and combine with ISO c
 - Python 3.x
 - [pycountry](https://pypi.org/project/pycountry/) - used for getting ISO country information
 - [nltk](https://pypi.org/project/nltk/) - used for finding unknown countries
+- [pymongo](https://pypi.org/project/pymongo/) - save data to database
+    - [more documentation](https://api.mongodb.com/python/current/installation.html)
+    - There might be one dependency for this. If it says a package isn't installed run pip install [package name]. If you do encounter this please remove this line and add it to this wiki
 
 ### Running
 
