@@ -1,27 +1,59 @@
 # Country Data
-Describing what's in the code/data subdirectory.
+Instructions on how to load country data from spreadsheet and combine with ISO country naming conventions. All of this is found in `/code/data/`. make sure any data that is being dealt with it being stored in `/code/data/data/`.
 
-## Dependencies
-- Python3.x
-- Pandas -- install with `python -m pip install pandas`
-- Numpy -- install with `python -m pip install numpy`
-- Jupyter Notebook -- works best via Anaconda (Numpy and Pandas should be installed by default in the Anaconda environment)
+### Dependencies
+- Python 3.x
+- [pycountry](https://pypi.org/project/pycountry/) - used for getting ISO country information
+- [nltk](https://pypi.org/project/nltk/) - used for finding unknown countries
 
-## Making the country statistics data file
-- Type `python create_electricity_json.py` (This will create a JSON file in the output folder) 
+### Running
 
-## What create_electricity_json.py does
-- Reads in the given data to a data frame
-- Drops all rows pertaining to non-countries (i.e. regions like "Northern America", and demographics like "High income")
-- Drops all rows that show data that isn't rural electricity access or total electricity access
-- Write new data frame with correct country names to fit the country mongoose schema
-- Write out the data frame as a JSON with 'record' orientation (In Mongo terms, as a JSON Array)
-- Read it back in as a string to add the statistics properly
-- Rewrite JSON with the correct representation of the country statistics
+1. python country_data_to_json.py
+2. create_country_json.py
+3. combine_data.py
+4. createdropdown_options.py
 
-## Making all country names the same
-The code for doing this is largely hard-coded, so please adapt it to your needs.
-- Run Jupyter Notebook from Anaconda Prompt using the `jupyter notebook` command
-- Navigate to correct directory
-- Open up the "Making_HTML_Country_Lists.ipynb" notebook
-- Run the cells
+### `country_data_to_json.py` - Convert country data csv to json
+The format should be that the first column is the country names and the other columns ar statistics. The file contains only values that should go into the statistics (Generally numerical values). This will construct the `CountryData.json` file which is just a JSON representation of the spreadsheet.
+
+Files needed:
+- `data/CountryData.csv`
+
+Output:
+- `data/CountryData.json`
+
+### `create_country_json.py` - constructing the base for each country JSON
+This will collect all the information for each country that is not supplied by CountryData.csv. It will either be able to automatically find the country, ask for confirmation, or ask for the correct 3 letter country code.
+The data collected includes:
+ - ISO 3166 country codes, country names, continent abbreviations, continent names
+ - ISO 4217 currency codes and names
+ - ISO 639 language codes and names
+
+Files needed:
+ - `data/CountryData.txt`
+ - `data/iso-country-info.txt`
+ - `data/iso-language-codes.txt`
+ - `data/iso-currency-codes.txt`
+
+Output:
+ - `data/CountryJson.json`
+
+### `combine_data.py` - combines country generated country information
+combines the general country info form `create_country_json.py` and statistic info in `ciuntry_data_to_json.py`. This is just aggregating general and statistical information.
+
+Files needed:
+- `data/CountryData.txt`
+
+Output:
+- `data/final_country_data.json`
+
+### `create_dropdown_options.py` - create country HTML dropdown
+this will create HTML dropdowns for frontend. This will create:
+ - Dropdown options with all countries
+ - Dropdown options for each continent containing countries in that continent
+
+Files needed:
+- `data/final_country_data.json`
+
+Output:
+- `data/dropdowns/...`
