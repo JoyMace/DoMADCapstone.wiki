@@ -296,6 +296,7 @@ This can contain any information that a donation might have. see [donation model
 
 - Allow for multiple countries and multiple organizations at the same time
 
-**notes**
+**Other**
 - [Email confirmation/Reset info](https://github.com/JoyMace/DoMADCapstone/wiki/Login-Email-Support)
 - [Unit Tests](https://github.com/JoyMace/DoMADCapstone/wiki/Unit-Test)
+- [Country Data](https://github.com/JoyMace/DoMADCapstone/wiki/Country-Data)
