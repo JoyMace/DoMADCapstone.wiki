@@ -4,3 +4,4 @@ Welcome to the DoMADCapstone wiki!
 [Setup Instructions](https://github.com/JoyMace/DoMADCapstone/wiki/Setup-Instructions) <br>
 [Backend Resource](https://github.com/JoyMace/DoMADCapstone/wiki/Backend-Resources) <br>
 [Style Guide](https://github.com/JoyMace/DoMADCapstone/wiki/Style-Guide)
+[Information for next Capstone Team](https://github.com/JoyMace/DoMADCapstone/wiki/Information-for-next-Capstone-Team)
