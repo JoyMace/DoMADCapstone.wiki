@@ -251,10 +251,10 @@ This can contain any information that a donation might have. see [donation model
 
 <ins>result</ins>
 
-- on success, gets list of organizations pertaining to the specified country's organizationIDs (country is found with input variable 'name'):
+- on success, 'List of organizations returned successfully', and returns list of organizations pertaining to the specified country's organizationIDs (country is found with input variable 'name'):
     - organizations: [organization]
 
-- on failure, either 'Could not find country' or 'Could not find organizations with given list of IDs'
+- on failure, either 'Could not find country' or 'Specified country has no organizations'
 
 <strong>insert organizations</strong>: POST- <code>/api/country-page/country/insert-organizations</code>
 
@@ -268,9 +268,13 @@ This can contain any information that a donation might have. see [donation model
 - Checks for:
   - If body is a list, gets multiple organizations to insert
 
-- On success, inserts organizationIDs to specified country
+- On success, inserts organizationIDs to specified country, 'Successfully inserted organizations to specified country'
 
-- On failure, either 'Could not find specified country', 'Could not find organizations', or 'Found country, but failed to update organizationIDs'
+- On failure, either 'Could not find specified country', or 'Could not find organizations'
+
+<ins>Future work</ins>
+
+- Allow for multiple countries and multiple organizations at the same time
 
 <strong>remove organizations</strong>: POST- <code>/api/country-page/country/remove-organizations</code>
 
@@ -284,10 +288,13 @@ This can contain any information that a donation might have. see [donation model
 - Checks for:
   - If body is a list, gets multiple organizations to remove
 
-- On success, removes organizations specified from country
+- On success, removes organizations specified from country, 'Successfully removed organizations of specified country'
 
-- On failure, either 'Could not find specified country', 'Could not find organizations', or 'Found country, but failed to update organizationIDs'
+- On failure, either 'Could not find specified country', 'Country has no organizations to remove', or 'Failed to save updated country to database'
 
+<ins>Future work</ins>
+
+- Allow for multiple countries and multiple organizations at the same time
 
 **notes**
 - [Email confirmation/Reset info](https://github.com/JoyMace/DoMADCapstone/wiki/Login-Email-Support)
