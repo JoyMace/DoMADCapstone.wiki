@@ -1,7 +1,7 @@
 All the additional code implemented for Uploading User Profile Image are on this branch: 
 - **Uploading User Profile Image**
 
-#TODO: Image styling and rendering the image without having to refresh the page. (This is to be found in the Account.js file)
+**#TODO**: Image styling and rendering the image without having to refresh the page. (This is to be found in the Account.js file)
 
 <strong> upload </strong>: POST - <code>/api/user/profile_image/upload</code>
 
