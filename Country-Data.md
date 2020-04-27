@@ -12,9 +12,10 @@ Instructions on how to load country data from spreadsheet and combine with ISO c
 ### Running
 
 1. python country_data_to_json.py
-2. create_country_json.py
-3. combine_data.py
-4. createdropdown_options.py
+2. python create_country_json.py
+3. python combine_data.py
+4. python createdropdown_options.py
+5. python save_to_mongo.py
 
 ### `country_data_to_json.py` - Convert country data csv to json
 The format should be that the first column is the country names and the other columns ar statistics. The file contains only values that should go into the statistics (Generally numerical values). This will construct the `CountryData.json` file which is just a JSON representation of the spreadsheet.
