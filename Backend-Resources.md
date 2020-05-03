@@ -258,19 +258,29 @@ This can contain any information that a donation might have. see [donation model
 
 <strong>insert organizations</strong>: POST- <code>/api/country-page/country/insert-organizations</code>
 
-<ins>input</ins> (Can be array of JSON, but countryName is expected to be the same)
+<ins>General Information:</ins>
+  - Loops through every country that was given and attempts to insert the organizationID associated with 'orgName'
+  - Due to dealing with multiple database calls, the message back may be different from other APIs
+
+<ins>Input</ins> (Can be array of JSON, but orgName is expected to be the same)
 
 - orgName: String,
 - countryName: String
 
-<ins>result</ins>
+<ins>Result</ins>
 
 - Checks for:
-  - If body is a list, gets multiple organizations to insert
+  - If body is a list, gets multiple countries to insert organization to
 
-- On success, inserts organizationIDs to specified country, 'Successfully inserted organizations to specified country'
+- Failure, 3 Ways to fail:
+1) Organization not found -> Status: 404, Message: 'Could not find specified organization'
+2) Countries not found -> Status: 404, Message: 'Could not find specified countries'
+3) Not all countries successfully updated -> Status: 500, Message: Dictionary of country names as keys and short messages describing if the corresponding country was successfully updated as values:
+    - 'Success', or
+    - 'Failed, Error saving updated country'
 
-- On failure, either 'Could not find specified country', or 'Could not find organizations'
+- On success,
+    - Status: 200, Message: 'Successfully inserted organization to all specified countries'
 
 <ins>Future work</ins>
 
@@ -278,19 +288,30 @@ This can contain any information that a donation might have. see [donation model
 
 <strong>remove organizations</strong>: POST- <code>/api/country-page/country/remove-organizations</code>
 
-<ins>input</ins> (Can be array of JSON, but countryName is expected to be the same)
+<ins>General Information:</ins>
+  - Loops through every country that was given and attempts to remove the organizationID associated with 'orgName'
+  - Due to dealing with multiple database calls, the message back may be different from other APIs
+
+<ins>Input</ins> (Can be array of JSON, but orgName is expected to be the same)
 
 - orgName: String,
 - countryName: String
 
-<ins>result</ins>
+<ins>Result</ins>
 
 - Checks for:
-  - If body is a list, gets multiple organizations to remove
+  - If body is a list, gets multiple countries to remove the organization from
 
-- On success, removes organizations specified from country, 'Successfully removed organizations of specified country'
+- Failure, 3 Ways to fail:
+1) Organization not found -> Status: 404, Message: 'Could not find specified organization'
+2) Countries not found -> Status: 404, Message: 'Could not find specified countries'
+3) Not all countries successfully updated -> Status: 500, Message: Dictionary of country names as keys and short messages describing if the corresponding country was successfully updated as values:
+    - 'Success', or
+    - 'Failed, Error saving updated country', or
+    - 'Failed, No Organizations to remove'
 
-- On failure, either 'Could not find specified country', 'Country has no organizations to remove', or 'Failed to save updated country to database'
+- On success,
+    - Status: 200, Message: 'Successfully remove organization from all specified countries'
 
 <ins>Future work</ins>
 
