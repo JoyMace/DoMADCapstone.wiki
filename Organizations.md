@@ -12,7 +12,8 @@ Due to a lack of time, we decided to use the former strategy. <strong>We do not 
 
 If you decide to delete the current many-to-many relationship in sight of a better implementation,
 1) Delete the `organizationIDs` attribute from the country model, found in `code/models/country.js`
-2) Re-run code in the `code/data` folder to re-populate the countries collection (to remove the organizationIDs attributes).
+2) Delete the `organizationIDs` line from the `get-country-info API` 
+3) Re-run code in the `code/data` folder to re-populate the countries collection (to remove the organizationIDs attributes).
 
 Please note that removing this layout will cause the organization APIs to stop functioning, as they hinge on there being an `organizationIDs` attribute.
 
