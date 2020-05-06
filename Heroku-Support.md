@@ -29,3 +29,9 @@ Viewing heroku logs live: `heroku logs --tails`
 ### Application Structure
 
 The structure of the application is laid out where the root folder contains a package.json which Heroku uses to build the frontend and deploy the backend. The backend and frontend do not run together on Heroku. Instead, the front end is built into a production build and the backend in ran. The backend processes input and forwards anything frontend related to the production build.
+
+Environment variables for DoMAD are set in the Heroku server settings under Config Vars. Variables found here are:
+ - CHECK_HEROKU: Checks if we are running on Heroku or development
+ - EMAIL_PASSWORD: Password to the DoMAD email
+ - EMAIL_USERNAME: DoMAD email
+ - MONGODB_CONNECTION_STRING: String used to connect to the MongoDB server
